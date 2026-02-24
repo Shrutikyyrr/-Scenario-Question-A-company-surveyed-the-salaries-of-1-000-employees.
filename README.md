@@ -1,0 +1,1 @@
+# -Scenario-Question-A-company-surveyed-the-salaries-of-1-000-employees.
